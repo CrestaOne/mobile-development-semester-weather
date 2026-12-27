@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.weather.SearchViewModelTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-27T12:31:51.325Z" hostname="DESKTOP-Q2FI2EI" time="0.079">
+  <properties/>
+  <testcase name="addCityError_isExposedInState" classname="com.example.weather.SearchViewModelTest" time="0.031"/>
+  <testcase name="networkError_showsErrorAndRetryLoadsResults" classname="com.example.weather.SearchViewModelTest" time="0.018"/>
+  <testcase name="query_isDebouncedAndProducesResults" classname="com.example.weather.SearchViewModelTest" time="0.01"/>
+  <testcase name="blankQuery_clearsPreviousResultsWithoutNewRequest" classname="com.example.weather.SearchViewModelTest" time="0.009"/>
+  <testcase name="addCity_reportsSuccessThenDuplicateWithoutSecondInsert" classname="com.example.weather.SearchViewModelTest" time="0.011"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

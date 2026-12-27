@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.weather.WeatherDtoMappingTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-27T12:31:51.420Z" hostname="DESKTOP-Q2FI2EI" time="0.118">
+  <properties/>
+  <testcase name="geocodingJson_mapsLocalizedNameAndGracefullyHandlesMissingSections" classname="com.example.weather.WeatherDtoMappingTest" time="0.085"/>
+  <testcase name="forecastJson_mapsCurrentNext24HoursAndSevenDays" classname="com.example.weather.WeatherDtoMappingTest" time="0.032"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

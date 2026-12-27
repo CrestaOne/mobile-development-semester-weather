@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="11" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-12-27T12:31:44" hostname="localhost">
+  <testsuite name="com.example.weather.OfflineFirstWeatherRepositoryTest" tests="6" failures="0" errors="0" skipped="0" time="0.901" timestamp="2026-12-27T12:31:44" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="reopenedRepositoryWithoutNetwork_stillReadsCachedForecast" classname="com.example.weather.OfflineFirstWeatherRepositoryTest" time="0.583" />
+    <testcase name="refreshSuccess_storesSnapshotInRoomAndEmitsDomainForecast" classname="com.example.weather.OfflineFirstWeatherRepositoryTest" time="0.072" />
+    <testcase name="networkFailure_keepsOldCacheAndErrorIsTyped" classname="com.example.weather.OfflineFirstWeatherRepositoryTest" time="0.066" />
+    <testcase name="duplicateCity_returnsExistingIdAndDeleteRemovesCache" classname="com.example.weather.OfflineFirstWeatherRepositoryTest" time="0.096" />
+    <testcase name="searchCities_mapsLocalizedGeocodingResultsAndBlankQuerySkipsApi" classname="com.example.weather.OfflineFirstWeatherRepositoryTest" time="0.017" />
+    <testcase name="invalidForecastResponse_returnsDataErrorAndKeepsCache" classname="com.example.weather.OfflineFirstWeatherRepositoryTest" time="0.067" />
+  </testsuite>
+  <testsuite name="com.example.weather.WeatherDaoTest" tests="5" failures="0" errors="0" skipped="0" time="0.251" timestamp="2026-12-27T12:31:44" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="observeCities_returnsCitiesSortedByName" classname="com.example.weather.WeatherDaoTest" time="0.047" />
+    <testcase name="deleteCity_cascadesSnapshotAndRemovesCityFromFlows" classname="com.example.weather.WeatherDaoTest" time="0.072" />
+    <testcase name="upsertSnapshot_replacesCachedPayloadAndTimestamp" classname="com.example.weather.WeatherDaoTest" time="0.043" />
+    <testcase name="insertCity_ignoresDuplicateCoordinates" classname="com.example.weather.WeatherDaoTest" time="0.038" />
+    <testcase name="insertCity_generatesIdAndCanBeFoundByCoordinates" classname="com.example.weather.WeatherDaoTest" time="0.051" />
+  </testsuite>
+</testsuites>

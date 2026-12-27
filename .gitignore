@@ -1,0 +1,18 @@
+# Gradle
+.gradle/
+build/
+**/build/
+.kotlin/
+**/.kotlin/
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS files
+.DS_Store
+Thumbs.db

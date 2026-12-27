@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.weather.DetailsViewModelTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-27T12:31:50.763Z" hostname="DESKTOP-Q2FI2EI" time="0.484">
+  <properties/>
+  <testcase name="failedRefreshWithoutCache_showsErrorAndNoWeather" classname="com.example.weather.DetailsViewModelTest" time="0.435"/>
+  <testcase name="cachedForecast_isShownAndRefreshedOnOpen" classname="com.example.weather.DetailsViewModelTest" time="0.004"/>
+  <testcase name="deleteFailure_keepsCityAndShowsStorageError" classname="com.example.weather.DetailsViewModelTest" time="0.009"/>
+  <testcase name="deleteSuccess_setsDeletedAndCallsRepository" classname="com.example.weather.DetailsViewModelTest" time="0.004"/>
+  <testcase name="failedRefreshWithCache_setsOfflineNoticeAndKeepsWeather" classname="com.example.weather.DetailsViewModelTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.weather.WeatherFormattersTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-27T12:31:51.542Z" hostname="DESKTOP-Q2FI2EI" time="0.037">
+  <properties/>
+  <testcase name="temperature_roundsAndUsesTypographicMinus" classname="com.example.weather.WeatherFormattersTest" time="0.019"/>
+  <testcase name="dateAndTime_areFormattedInRussian" classname="com.example.weather.WeatherFormattersTest" time="0.005"/>
+  <testcase name="updatedAt_detectsTodayYesterdayAndOlderDate" classname="com.example.weather.WeatherFormattersTest" time="0.005"/>
+  <testcase name="decimal_usesRussianComma" classname="com.example.weather.WeatherFormattersTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
